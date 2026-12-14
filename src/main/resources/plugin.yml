@@ -1,0 +1,11 @@
+name: VERTPunish
+version: 1.0.0
+main: fun.vertffa.punish.VERTPunish
+api-version: '1.21'
+commands:
+  push:
+    description: Открыть меню наказаний VERT FFA
+    usage: /push
+permissions:
+  vertpunish.use:
+    default: op
